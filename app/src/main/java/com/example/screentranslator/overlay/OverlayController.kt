@@ -11,7 +11,7 @@ import android.view.WindowManager
  * AccessibilityService may add WITHOUT the SYSTEM_ALERT_WINDOW runtime permission. The window is
  * non-touchable and non-focusable so it never steals input from the app underneath.
  */
-class OverlayController(context: Context) {
+class OverlayController(private val context: Context) {
 
     private val windowManager =
         context.getSystemService(Context.WINDOW_SERVICE) as WindowManager

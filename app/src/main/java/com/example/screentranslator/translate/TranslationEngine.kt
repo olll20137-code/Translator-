@@ -1,6 +1,6 @@
 package com.example.screentranslator.translate
 
-import com.google.mlkit.nl.langid.LanguageIdentification
+import com.google.mlkit.nl.languageid.LanguageIdentification
 import com.google.mlkit.nl.translate.Translation
 import com.google.mlkit.nl.translate.Translator
 import com.google.mlkit.nl.translate.TranslatorOptions
